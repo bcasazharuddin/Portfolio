@@ -75,6 +75,18 @@ export const WorkExperience = [
   {
     company: "Faircent (Fairassets technologies india pvt. ltd.)",
     position: "Software Developer",
+    duration: "March 2025 - Present",
+    description: [
+      "Developed real-time SMS processing system with OTP-based authentication and notification services,capturing user consent and processing 100K+ records for automated financial analysis.",
+      "Implemented real-time Gmail integration using Google OAuth 2.0 and Gmail API, capturing user consent, enabling verification and notifications, processing 100K+ emails for automated financial analysis.",
+      "Built Augmont digital gold trading modules (sell, transaction history, portfolio tracking, invoice generation) in Freedm, enabling real-time portfolio management for 100K+ users.",
+      "Developed Nudges APIs analyzing Email & SMS data to deliver personalized Bill, Loan & Investment reminders with payment actions, processing 100K+ records, boosting user engagement by 30%."
+    ],
+    website: "https://faircent.in"
+  },
+  {
+    company: "Faircent (Fairassets technologies india pvt. ltd.)",
+    position: "Software Developer",
     duration: "July 2023 - October 2024",
     description: [
       "Developed multiple APIs for payment details, EMI, foreclosure, SOA, communication logs, professional details, guarantor details, credit reports, and search functionality.",
@@ -88,7 +100,7 @@ export const WorkExperience = [
       "Developed a fraud detection system, capturing suspicious activity by identifying and flagging high-risk users and aid the RBI",
       "Integrated Cashfree and Karza APIs to verify 1,00,000+ user bank accounts, streamlining validation and enhancing data accuracy."
     ],
-    website: "https://faircent.com"
+    website: "https://faircent.in"
   },
   {
     company: "Faircent  (Fairassets technologies india pvt. ltd.)",
@@ -101,6 +113,6 @@ export const WorkExperience = [
       "Established a comprehensive user notification system with email alerts to ensure transparency in the loan disbursement process.",
       "Developed a module to save and display admin activity and user journey logs for administrative oversight."
     ],
-    website: "https://faircent.com"
+    website: "https://faircent.in"
   },
 ]

@@ -23,7 +23,7 @@ const Summary = () => {
       </div>
       <p>
         I&apos;m a passionate Full-Stack Developer with almost{" "}
-        <b>2 years of experience</b> as a working professional. I love crafting
+        <b>2.5+ years of experience</b> as a working professional. I love crafting
         clean, efficient, and scalable web applications. With a strong
         foundation in backend services and a keen eye for frontend design, I
         thrive on solving complex problems and delivering impactful solutions.
